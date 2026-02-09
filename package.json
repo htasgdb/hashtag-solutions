@@ -1,0 +1,13 @@
+{
+  "name": "hashtag-solutions",
+  "version": "1.0.0",
+  "description": "Hashtag Solutions — Company website for HT Advanced Solutions Group",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "author": "HT Advanced Solutions Group Pty Ltd",
+  "license": "PROPRIETARY",
+  "private": true
+}

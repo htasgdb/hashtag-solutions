@@ -1,0 +1,32 @@
+/* ==========================================================
+   HASHTAG SOLUTIONS — Homepage-Specific Styles
+   ========================================================== */
+
+/* Stagger the division cards animation */
+.page-home #divisionsGrid .division-card:nth-child(1)  { transition-delay: 0ms; }
+.page-home #divisionsGrid .division-card:nth-child(2)  { transition-delay: 50ms; }
+.page-home #divisionsGrid .division-card:nth-child(3)  { transition-delay: 100ms; }
+.page-home #divisionsGrid .division-card:nth-child(4)  { transition-delay: 150ms; }
+.page-home #divisionsGrid .division-card:nth-child(5)  { transition-delay: 200ms; }
+.page-home #divisionsGrid .division-card:nth-child(6)  { transition-delay: 250ms; }
+.page-home #divisionsGrid .division-card:nth-child(7)  { transition-delay: 300ms; }
+.page-home #divisionsGrid .division-card:nth-child(8)  { transition-delay: 350ms; }
+.page-home #divisionsGrid .division-card:nth-child(9)  { transition-delay: 400ms; }
+.page-home #divisionsGrid .division-card:nth-child(10) { transition-delay: 450ms; }
+.page-home #divisionsGrid .division-card:nth-child(11) { transition-delay: 500ms; }
+.page-home #divisionsGrid .division-card:nth-child(12) { transition-delay: 550ms; }
+.page-home #divisionsGrid .division-card:nth-child(13) { transition-delay: 600ms; }
+.page-home #divisionsGrid .division-card:nth-child(14) { transition-delay: 650ms; }
+.page-home #divisionsGrid .division-card:nth-child(15) { transition-delay: 700ms; }
+.page-home #divisionsGrid .division-card:nth-child(16) { transition-delay: 750ms; }
+
+/* Animate the division cards when they appear */
+.page-home #divisionsGrid .division-card.animate--hidden {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.page-home #divisionsGrid .division-card.animate--visible {
+  opacity: 1;
+  transform: translateY(0);
+}
